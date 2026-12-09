@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Proyectos Didácticos | CBT</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #263445;
+        }
+
+        header {
+            background: #142b45;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #cbd5e1;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 15px;
+        }
+
+        .proyectos {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .tarjeta {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px
+                        rgba(0,0,0,0.08);
+        }
+
+        .video {
+            width: 100%;
+            max-width: 320px;
+            aspect-ratio: 9 / 16;
+            margin: 15px auto;
+        }
+
+        .video iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #142b45;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Proyectos Didácticos</h1>
+    <p>Banco de Recursos Educativos del CBT</p>
+</header>
+
+<main>
+
+    <h2>Aprender creando</h2>
+
+    <p>
+        En este espacio encontrarás algunos de los
+        trabajos, proyectos y creaciones realizados
+        por nuestros estudiantes.
+    </p>
+
+    <section class="proyectos">
+
+        <article class="tarjeta">
+
+            <h2>Proyecto destacado</h2>
+
+            <p>
+                Conoce el trabajo realizado por
+                nuestros estudiantes.
+            </p>
+
+            <div class="video">
+
+                <iframe
+                    src="https://www.youtube.com/embed/imFx-0_i3Bo"
+                    title="Video del proyecto"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </article>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Banco de Recursos Educativos | CBT</p>
+</footer>
+
+</body>
+</html>
