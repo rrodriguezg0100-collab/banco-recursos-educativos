@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Práctica 01 de Python: solución de ecuaciones de segundo grado para Pensamiento Matemático II.">
+    <title>Práctica 01 | Ecuaciones de segundo grado</title>
+    <style>
+        :root {
+            --fondo: #101827;
+            --panel: #182438;
+            --panel-claro: #213149;
+            --texto: #edf3fb;
+            --suave: #b9c7d9;
+            --acento: #62d6a5;
+            --borde: #34465f;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            background: var(--fondo);
+            color: var(--texto);
+        }
+
+        .contenedor {
+            width: min(920px, 92%);
+            margin: 0 auto;
+            padding: 36px 0 56px;
+        }
+
+        .etiqueta {
+            display: inline-block;
+            padding: 5px 12px;
+            border: 1px solid var(--acento);
+            border-radius: 20px;
+            color: var(--acento);
+            font-size: 0.88rem;
+            font-weight: bold;
+        }
+
+        h1 {
+            margin: 16px 0 8px;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            line-height: 1.15;
+        }
+
+        h2 { margin-top: 0; }
+
+        .introduccion {
+            color: var(--suave);
+            font-size: 1.08rem;
+            max-width: 720px;
+        }
+
+        .panel {
+            margin-top: 24px;
+            padding: 24px;
+            background: var(--panel);
+            border: 1px solid var(--borde);
+            border-radius: 16px;
+        }
+
+        .formula {
+            margin: 16px 0;
+            padding: 18px;
+            background: var(--panel-claro);
+            border-radius: 12px;
+            text-align: center;
+            font-size: clamp(1.25rem, 4vw, 1.8rem);
+            font-weight: bold;
+            letter-spacing: 0.03em;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 12px 18px;
+            border-radius: 9px;
+            background: var(--acento);
+            color: #10251e;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .boton:hover { filter: brightness(1.08); }
+
+        code {
+            padding: 2px 6px;
+            background: var(--panel-claro);
+            border-radius: 5px;
+            color: #b7f4d9;
+        }
+
+        pre {
+            overflow-x: auto;
+            padding: 18px;
+            background: #0b1220;
+            border: 1px solid var(--borde);
+            border-radius: 10px;
+            color: #d8e5f5;
+            font-size: 0.92rem;
+        }
+
+        li { margin: 7px 0; }
+
+        .nota {
+            color: var(--suave);
+            font-size: 0.94rem;
+        }
+
+        footer {
+            margin-top: 30px;
+            color: var(--suave);
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .panel { padding: 18px; }
+            .contenedor { padding-top: 26px; }
+        }
+    </style>
+</head>
+<body>
+    <main class="contenedor">
+        <span class="etiqueta">PENSAMIENTO MATEMÁTICO II · PYTHON</span>
+        <h1>Práctica 01: Ecuaciones de segundo grado</h1>
+        <p class="introduccion">
+            En esta práctica construiremos un programa que calcula las soluciones
+            reales de una ecuación cuadrática a partir de los valores de sus
+            coeficientes.
+        </p>
+
+        <section class="panel">
+            <h2>1. Propósito</h2>
+            <p>
+                Aplicar conceptos de álgebra y pensamiento matemático mediante
+                un programa en Python, utilizando entrada de datos, operaciones
+                aritméticas y estructuras condicionales.
+            </p>
+        </section>
+
+        <section class="panel">
+            <h2>2. Recordemos el contenido matemático</h2>
+            <p>La ecuación de segundo grado tiene la forma general:</p>
+            <div class="formula">ax² + bx + c = 0 &nbsp; (a ≠ 0)</div>
+            <p>
+                El discriminante permite identificar cuántas soluciones reales
+                tiene la ecuación:
+            </p>
+            <div class="formula">Δ = b² − 4ac</div>
+            <ul>
+                <li>Si Δ es menor que cero, no hay raíces reales.</li>
+                <li>Si Δ es igual a cero, existe una raíz real.</li>
+                <li>Si Δ es mayor que cero, existen dos raíces reales.</li>
+            </ul>
+        </section>
+
+        <section class="panel">
+            <h2>3. ¿Qué aprenderemos de Python?</h2>
+            <ul>
+                <li><code>print()</code>: mostrar mensajes y resultados.</li>
+                <li><code>input()</code>: solicitar datos al usuario.</li>
+                <li><code>float()</code>: convertir la entrada en un número que puede tener decimales.</li>
+                <li>Variables y operadores aritméticos.</li>
+                <li><code>if</code>, <code>elif</code> y <code>else</code>: tomar decisiones.</li>
+            </ul>
+        </section>
+
+        <section class="panel">
+            <h2>4. Descarga el programa</h2>
+            <p>
+                Descarga el archivo Python, ábrelo en tu entorno de trabajo
+                (por ejemplo, Python en una computadora o Pydroid 3 en Android)
+                y ejecútalo.
+            </p>
+           <!-- <a class="boton" href="practica_01_ecuacion_segundo_grado.py" download>
+                Descargar práctica (.py)
+            </a>
+-->
+            <p class="nota">
+               nota
+            </p>
+            <a href="practica_01_ecuacion_segundo_grado.py" download>
+    Descargar práctica Python
+</a>
+        </section>
+
+        <section class="panel">
+            <h2>5. Comprueba el funcionamiento</h2>
+            <p>Prueba con estos valores:</p>
+            <ul>
+                <li><strong>a = 1, b = -5, c = 6:</strong> dos raíces reales.</li>
+                <li><strong>a = 1, b = 2, c = 1:</strong> una raíz real.</li>
+                <li><strong>a = 1, b = 1, c = 1:</strong> no hay raíces reales.</li>
+            </ul>
+            <p class="nota">
+                Recuerda: el coeficiente a no puede ser cero en una ecuación
+                de segundo grado.
+            </p>
+        </section>
+
+        <footer>
+            Banco de Recursos Educativos del CBT · Material didáctico de programación
+        </footer>
+    </main>
+</body>
+</html>
